@@ -1,0 +1,42 @@
+export const Success = {
+  SIGNUP: "Criação de login concluída",
+  SIGNIN: "Login concluído",
+  NEW_SIGNIN_GOOGLE: "Complete seu cadastro",
+  PURCHASE_CREATED: "Os ingressos foram salvos",
+  PURCHASE_PDV_CREATED: "Os ingressos foram enviados",
+  TRANSACTION_SUCCESSFUL: "Transação realizada com sucesso",
+  PURCHASE_UPDATED: "Transação atualizada com sucesso",
+  CART_UPDATED: "Lista de ingressos atualizada",
+  COUPON_FOUND: "Cupom Adicionado",
+  IS_ORGANIZER: "O usuário já possui conta de organizador",
+  SELLER_FOUND: "Vendedor encontrado",
+  SELLER_CREATED: "Vendedor adicionado",
+  LIST_SUCCESSFULL: "Listagem concluída",
+  COURTESY_SUCCESSFUL: "Ingressos de cortesia adicionados com sucesso",
+  TICKET_SENT: "O ingresso foi enviado",
+  PURCHASE_TICKETS_SENT: "Os ingressos da compra foram enviados",
+  PIX_PAYMENT_INFO_SENT: "Os dados da cobrança foram enviados",
+  IMAGE_UPDATED: "A imagem foi atualizada",
+  SETTINGS_UPDATED: "As configurações foram atualizadas",
+  RECOVERY_EMAIL_SENT: "Email enviado",
+  RECOVERY_CODE_VALID: "Código válido",
+  RECOVERY_PASSWORD_COMPLETED:
+    "A recuperação de senha foi concluída com sucesso. Você já pode fazer login.",
+  FINANCIAL_TRANSFER_CREATED: "A transferência foi criada",
+
+  //Mensagens do app do organizador
+  EVENT_LIST: "A lista de ingressozz foi atualizada com sucesso",
+  PURCHASE_LIST: "A lista de compras foi atualizada com sucesso",
+  TICKET_CHECKED: "O ingresso foi encontrado",
+  TICKET_CHECKED: "O ingresso foi encontrado",
+  TICKET_UPDATED: "O ingresso foi atualizado",
+  TICKETS_SYNC: "Os ingressos foram sincronizados",
+
+  SUBSCRIPTION_CREATED: "A inscrição foi realizada",
+  CUSTOM_PLAN_CREATED: "A criação do plano customizado foi realizada",
+  CUSTOM_PLAN_UPDATED: "A edição do plano customizado foi realizada",
+
+  GENERIC_CREATED: "O registro foi salvo com sucesso",
+  GENERIC_UPDATE: "O registro foi atualizado com sucesso",
+  GENERIC_DELETE: "O registro foi excluído com sucesso",
+};
